@@ -13,6 +13,14 @@ npm run test
 
 The frontend runs on `http://localhost:5173`. The Express API runs on `http://localhost:4000` and stores templates in `server/templates.json`.
 
+## Validation
+
+```bash
+npm run typecheck
+npm run test
+npm run build
+```
+
 ## What Is Included
 
 - Fixed `400x500` editable popup canvas
